@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeManagement.API", "EmployeeManagement.API\EmployeeManagement.API.csproj", "{B4D246E4-DEC3-4A54-86FB-43D18D7663DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeManagement.Core", "EmployeeManagement.Core\EmployeeManagement.Core.csproj", "{C012BB3C-0316-46BA-AE87-4F4414EA6FFE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeManagement.Infrastructure", "EmployeeManagement.Infrastructure\EmployeeManagement.Infrastructure.csproj", "{57B5D057-A12F-4931-9B52-1B3EA97D61CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4D246E4-DEC3-4A54-86FB-43D18D7663DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4D246E4-DEC3-4A54-86FB-43D18D7663DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4D246E4-DEC3-4A54-86FB-43D18D7663DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4D246E4-DEC3-4A54-86FB-43D18D7663DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C012BB3C-0316-46BA-AE87-4F4414EA6FFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C012BB3C-0316-46BA-AE87-4F4414EA6FFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C012BB3C-0316-46BA-AE87-4F4414EA6FFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C012BB3C-0316-46BA-AE87-4F4414EA6FFE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57B5D057-A12F-4931-9B52-1B3EA97D61CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57B5D057-A12F-4931-9B52-1B3EA97D61CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57B5D057-A12F-4931-9B52-1B3EA97D61CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57B5D057-A12F-4931-9B52-1B3EA97D61CF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CEB748B3-D231-43DB-BE30-60D1D38837F4}
+	EndGlobalSection
+EndGlobal
